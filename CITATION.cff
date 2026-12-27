@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Exact Second-Order Correction to the Optimal Torsion-Frequency Product of Thin Convex Sections (PC-91159)"
+message: "If you use this proof, please cite this repository."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: University of Hong Kong
+date-released: 2026-12-27
+license: CC-BY-4.0
